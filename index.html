@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelmi — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 720px; margin: 0 auto; padding: 48px 20px;
+    font: 16px/1.6 ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: #1f1e1d; background: #faf9f5;
+  }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  .date { color: #8b8987; margin-bottom: 24px; }
+  .lead { background: #fff; border: 1px solid #e6e3dd; border-left: 4px solid #d97757;
+          padding: 14px 16px; border-radius: 8px; font-weight: 600; }
+  code { background: #efece6; padding: 1px 5px; border-radius: 4px; }
+  a { color: #b8703f; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f5f4f2; background: #1f1e1d; }
+    .lead { background: #2a2927; border-color: #4a4845; }
+    code { background: #2a2927; }
+  }
+</style>
+</head>
+<body>
+  <h1>Kelmi — Privacy Policy</h1>
+  <div class="date">Last updated: 8 July 2026</div>
+
+  <p class="lead">Kelmi collects nothing. No account, no server, no tracking, no
+  telemetry. Your conversations never leave your browser.</p>
+
+  <p>Kelmi is a Chrome extension that adds full-text search to your own Claude
+  (claude.ai) conversation history.</p>
+
+  <h2>What data Kelmi accesses</h2>
+  <p>To let you search inside your conversations, Kelmi reads your own
+  conversation list and message content from Claude's own interface (claude.ai),
+  using the session you are already logged into. It uses this only to build a
+  <strong>local search index</strong> stored inside your browser.</p>
+
+  <h2>Where your data is stored</h2>
+  <p>Everything Kelmi stores stays <strong>on your device</strong>, inside your
+  browser's local storage (IndexedDB). Nothing is uploaded, synced, shared, or
+  sent to any third party or to us. Kelmi has <strong>no backend server</strong>.</p>
+
+  <h2>What Kelmi does NOT do</h2>
+  <ul>
+    <li>It does <strong>not</strong> collect, transmit, sell, or share any personal data.</li>
+    <li>It does <strong>not</strong> use analytics, tracking, cookies, or advertising.</li>
+    <li>It does <strong>not</strong> contact any server other than <code>claude.ai</code>.
+        You can verify this in DevTools → Network: no request from Kelmi leaves
+        your browser toward any other domain.</li>
+    <li>It does <strong>not</strong> create an account or ask for personal information.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p>Kelmi requests a single host permission: access to <code>https://claude.ai/*</code>.
+  This is required to read your own conversation list and message content from
+  Claude's interface in order to build the local search index. No broader
+  permissions (such as <code>tabs</code> or access to other websites) are requested.</p>
+
+  <h2>Limited Use</h2>
+  <p>Kelmi's handling of any information obtained from claude.ai adheres to the
+  <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq/">Chrome
+  Web Store User Data Policy</a>, including its <strong>Limited Use</strong>
+  requirements. Kelmi does <strong>not</strong> sell or transfer this information
+  to third parties, and does <strong>not</strong> use it for advertising,
+  creditworthiness, or any purpose other than providing the extension's single
+  feature — local, in-browser search of the user's own Claude conversations.</p>
+
+  <h2>Data retention and your control</h2>
+  <p>All data (the local search index) is retained <strong>only in your
+  browser</strong> for as long as you keep the extension installed, never on any
+  server. You remove everything Kelmi stores simply by uninstalling the extension
+  (or clearing site data for claude.ai). There is no server-side data to delete,
+  because none exists.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:abouelazzeziko@gmail.com">abouelazzeziko@gmail.com</a></p>
+</body>
+</html>
